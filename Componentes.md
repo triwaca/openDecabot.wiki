@@ -1,5 +1,5 @@
 Aqui você encontrará a lista de componentes necessários para montar um Decabot completo. Os links apresentados são referências de lojas parceiras, mas que podem ser encontrados em outros locais.
-| componente | quantidade | link 1 | link 2 | Observação |
+| componente | quant | link 1 | link 2 | Observação |
 |------------|------------|------------|------------|------------|
 | Wemos D1 Mini | 1 | [Smartkits](https://www.smartkits.com.br/placa-wemos-d1-mini-esp8266-12f-wifi)|[Autocore](https://www.autocorerobotica.com.br/placa-wemos-d1-mini-wifi-esp8266-12f)| Microcontroladora|
 | Wemos LED Matrix Shield | 1 | [Eletronik LV](https://eletroniklv.com.br/matriz-shield-led-8x8-v1-0) | [Wemos](https://www.wemos.cc/en/latest/d1_mini_shield/matrix_led.html) | Tamanho tela 20 x 20 mm |
