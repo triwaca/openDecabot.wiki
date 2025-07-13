@@ -38,4 +38,44 @@ As ferramentas necessárias para a montagem e programação são as seguintes:
 
 # Montagem do chassi e componentes
 
-Tenha a mão todos os componentes e ferramentas para a montagem antes de iniciar. 
+Tenha à mão todos os componentes e ferramentas para a montagem antes de iniciar. 
+
+1. Inicie encaixando um servo motor 360 no chassi principal (peça _bottom_), e prendendo-o com a peça lateral, direita ou esquerda. Para prender, use dois parafusos 3mm (comprimento pelo menos 12mm), e chave phillips/fenda pequena. 
+
+![Montando decabot passo 1](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_1.png)
+
+2. Ao encaixar os servo motores, use o gancho e passador de fio para posicionar e prender os fios dos motores. 
+
+![Montando decabot passo 2](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_2.PNG)
+
+3. Encaixe o suporte de 4 pilhas AA na parte de baixo do chassi. Passe os fios pelas canaletas para que fiquem visíveis por cima do chassi. 
+
+![Montando decabot passo 3](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_3.PNG)
+
+4. Coloque o segundo motor e prenda-o com a outra peça lateral e mais dois parafusos 3mm. 
+
+![Montando decabot passo 4](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_4.PNG)
+
+5. Parafuse as rodas nos servo motores usando os parafusos pequenos presentes nos acessórios do seu servomotor. Use uma chave pequena phillips ou uma chave de relojoeiro. Os parafusos devem estar bem presos, ao ponto que ao forçar o giro das rodas, que os servo motores também girem. 
+
+![Montando decabot passo 5](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_5.PNG)
+
+6. Se não tiver colocado ainda os pneus, coloque-os nas rodas com cuidado, se necessário rodando as rodas para encaixar. 
+
+![Montando decabot passo 6](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_6.PNG)
+
+7. (Opcional) Encaixe a plaqueta de acrílico na frente do chassi usando dois parafusos de 3mm. 
+
+![Montando decabot passo 7](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_7.PNG)
+
+8. Monte as placas de circuito entre si, e as encaixe no chassi por dentro, primeiro encaixando a parte da frente (matriz de LED) e depois posicionando a traseira. Nesse momento faça as devidas conexões dos motores servo e dos fios do suporte de bateria. Lembre-se que a **porta USB** do Wemos D1 mini deve apontar **para cima**!
+
+![Montando decabot passo 8](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_8.PNG)
+
+9. Encaixe a peça guia das placas, posicionando-a de forma que as placas fiquem presas. Fixe tudo com um parafuso de 3mm.
+
+![Montando decabot passo 9](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_9.PNG)
+
+10. Parafuse a capota usando dois parafusos de 3mm e chave correspondente. As portas devem fechar e abrir com facilidade. 
+
+![Montando decabot passo final](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_A.PNG)
