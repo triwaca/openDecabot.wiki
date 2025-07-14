@@ -79,6 +79,22 @@ O display encaixa-se no Wemos D1 Mini como mostrado na figura abaixo:
 
 ![Wemos LED matrix montado](https://github.com/triwaca/openDecabot/blob/main/images/componentsWemos_ledMatrixConnected.JPG)
 
+## Decabot Mini Shield Lite
+
+![Wemos Decabot Mini Shield Lite](https://github.com/triwaca/openDecabot/blob/main/decabotMiniShield/openDecabot_miniShieldOnHand.png)
+
+A conexão entre as pilhas, os servo motores e a controladora é feita por uma shield específica, chamada de Decabot Mini Shield Lite. Ela pode ser adquirida com parceiros comerciais, ou pode ser montada uma versão simplificada dela usando uma placa de circuitos PCB pré-perfurada. A versão comprada tem, além das conexões dos servos nas portas D0 e D6, um Buzzer na porta D8, conexão para giroscópio, acelerômetro e magnetômetro I2C, conexão para tela OLED I2C, e conexão para sensores diversos (como seguidores de linha).
+
+### Montando uma Mini Shield
+
+Para montar uma mini shield recomendamos usar como base uma placa de circuitos virgem pré-perfurada. A placa que for usada precisa ter pelo menos 10 furos de lado a lado e o ideal de 9 ou 10 furos de cima a abaixo. A placa, após cortada, não pode ter mais de 30mm de largura nem de altura. Recomendamos a compra do modelo pré-perfurado de 30mm por 70mm, para ser cortado. 
+
+![New perfboard](https://github.com/triwaca/openDecabot/blob/main/images/componentsWemos_perfBoardNew.JPG)
+
+O circuito básico da placa está exibido a seguir. Trata-se apenas de uma ponte de conexão entre os servo motores aos pinos D0 e D6, além da alimentação com 5 volts. Também temos a conexão das pilhas até o pino 5 volts, antes passando por uma chave liga-desliga. 
+
+![Homemade Mini Shield Lite](https://github.com/triwaca/openDecabot/blob/main/decabotMiniShield/openDecabot_basicCircuit.png)
+
 # Montagem Geral
 
 Tenha à mão todos os componentes e ferramentas para a montagem antes de iniciar. 
