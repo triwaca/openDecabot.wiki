@@ -24,7 +24,7 @@ Aqui temos a listagem das peças 3D necessárias para a impressão do chassi int
 | right | 1 | [right_OpenDecabotMINIV1.stl](/3dPrint/right_OpenDecabotMINIV1.stl) | Suporte padrão ou árvore | Se necessário imprimir com saias (brim)  | ![right 3d](https://github.com/triwaca/openDecabot/blob/main/images/right3D_p.png) |
 | top | 1 | [top_OpenDecabotMINIV1.stl](/3dPrint/top_OpenDecabotMINIV1.stl) | Sem suporte | Imprimir de cabeça para baixo, contém dobradiças | ![top 3d](https://github.com/triwaca/openDecabot/blob/main/images/top3D_p.png) |
 | wheel | 2 | [wheel_OpenDecabotMINIV1.stl](/3dPrint/wheel_OpenDecabotMINIV1.stl) | Suporte árvore | Configurar para que não precise de suporte nas bordas | ![wheel 3d](https://github.com/triwaca/openDecabot/blob/main/images/wheel3D_p.png) |
-| linef | 1 | [lineFollow_OpenDecabotMINIV1.stl](/3dPrint/accessories/lineFollow_OpenDecabotMINIV1.stl) | Sem suporte | Peça opcional. Imprimir inclinado a 45º | ![line follow 3d](https://github.com/triwaca/openDecabot/blob/main/images/linef3D_p.png) |
+| linef | 1 | [lineFollow_OpenDecabotMINIV1.stl](/3dPrint/accessories/lineFollow_OpenDecabotMINIV1.stl) | Sem suporte | Peça opcional. Imprimir inclinado a 45º e com bordas de fixação | ![line follow 3d](https://github.com/triwaca/openDecabot/blob/main/images/linef3D_p.png) |
 
 ![Peças 3D todas juntas](https://github.com/triwaca/openDecabot/blob/main/images/3dprinted_openDecabotMini.jpg)
 
