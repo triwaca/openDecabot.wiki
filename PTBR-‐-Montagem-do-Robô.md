@@ -42,7 +42,6 @@ As ferramentas necessárias para a montagem e programação são as seguintes:
 # Montagem dos circuitos
 
 ## Microcontroladora Wemos D1 Mini ![Mediano](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot3.png)
-[![Médiano](url)](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot3.png)
 
 ![Wemos D1 Mini](https://github.com/triwaca/openDecabot/blob/main/images/componentsWemos_wemosD1Mini.JPG)
 
@@ -68,7 +67,6 @@ O mais importante para a montagem são os pequenos parafusos que prendem a roda 
 ![Servo Motor 5v](https://github.com/triwaca/openDecabot/blob/main/images/componentsWemos_servo.JPG)
 
 ## Display Matriz de LED ![Mediano](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot3.png)
-[![Médiano](url)](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot3.png)
 
 ![Wemos LED matrix](https://github.com/triwaca/openDecabot/blob/main/images/componentsWemos_ledMatrix.JPG)
 
@@ -80,11 +78,15 @@ O display encaixa-se no Wemos D1 Mini como mostrado na figura abaixo:
 
 ![Wemos LED matrix montado](https://github.com/triwaca/openDecabot/blob/main/images/componentsWemos_ledMatrixConnected.JPG)
 
-## Decabot Mini Shield Lite ![Mediano](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot3.png)
+## Decabot Mini Shield Lite
+
+A conexão entre as pilhas, os servo motores e a controladora é feita por uma shield específica, chamada de Decabot Mini Shield Lite. Ela pode ser adquirida com parceiros comerciais, ou pode ser montada uma versão simplificada dela usando uma placa de circuitos PCB pré-perfurada. A versão comprada tem, além das conexões dos servos nas portas D0 e D6, um Buzzer na porta D8, conexão para giroscópio, acelerômetro e magnetômetro I2C, conexão para tela OLED I2C, e conexão para sensores diversos (como seguidores de linha).
+
+### Adquirindo uma Decabot Mini Shield ![Tranquilo](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot5.png)
 
 ![Wemos Decabot Mini Shield Lite](https://github.com/triwaca/openDecabot/blob/main/decabotMiniShield/openDecabot_miniShieldOnHand.png)
 
-A conexão entre as pilhas, os servo motores e a controladora é feita por uma shield específica, chamada de Decabot Mini Shield Lite. Ela pode ser adquirida com parceiros comerciais, ou pode ser montada uma versão simplificada dela usando uma placa de circuitos PCB pré-perfurada. A versão comprada tem, além das conexões dos servos nas portas D0 e D6, um Buzzer na porta D8, conexão para giroscópio, acelerômetro e magnetômetro I2C, conexão para tela OLED I2C, e conexão para sensores diversos (como seguidores de linha).
+Você pode comprar uma Decabot Mini Shield montada, ou mesmo um conjunto com todas as peças necessárias para programar seu openDecabot com nossos parceiros comerciais, através do link [parceiros comerciais Decabot](https://github.com/triwaca/openDecabot/wiki/Parceiros-Comerciais-Decabot).
 
 ### Montando uma Mini Shield ![Expert](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot1.png)
 
