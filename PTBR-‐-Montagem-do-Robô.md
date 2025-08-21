@@ -1,4 +1,4 @@
-# Componentes
+# Componentes ![Fácil](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot4.png)
 
 Aqui você encontrará a lista de componentes necessários para montar um Decabot completo. Os links apresentados são referências de lojas parceiras, mas que podem ser encontrados em outros locais.
 | componente | quant | link 1 | link 2 | Observação |
@@ -13,22 +13,22 @@ Aqui você encontrará a lista de componentes necessários para montar um Decabo
 | Borracha de vedação 2" | 2 | [Leroy Merlin](https://www.leroymerlin.com.br/anel-de-vedacao-borracha-esgoto-50mm-ou-2-tigre_85301230) | | Material de construção, referência DN50 |
 | Chassi impresso em 3D | 1 | | | Imprima você mesmo! [Download](https://github.com/triwaca/openDecabot/tree/main/3dPrint) |
 
-# Impressão 3D
+# Impressão 3D ![Mediano](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot3.png)
 
 Aqui temos a listagem das peças 3D necessárias para a impressão do chassi inteiro,e as recomendações que damos para a melhor qualidade em cada impressão. As peças podem ser impressas tanto em PLA quando ABS, e foram testadas em altura de camada 0,20mm. As peças que contém dobradiças não devem ser impressas com suportes, pois estes podem entupir as dobradiças, fazendo com que o mecanismo não funcione.
 
 | peça | quant | arquivo | suporte | observação | imagem |
 |------|------|------|------|------|------|
-| bottom | 1 | [bottom_OpenDecabotMINIV1.stl](/3dPrint/bottom_OpenDecabotMINIV1.stl) | Sem suporte | Contém dobradiças | ![bottom 3d](https://github.com/triwaca/openDecabot/blob/main/images/bottom3D_p.png) |
-| left | 1 | [left_OpenDecabotMINIV1.stl](/3dPrint/left_OpenDecabotMINIV1.stl) | Suporte padrão ou árvore | Se necessário imprimir com saias (brim) | ![left 3d](https://github.com/triwaca/openDecabot/blob/main/images/left3D_p.png) |
-| right | 1 | [right_OpenDecabotMINIV1.stl](/3dPrint/right_OpenDecabotMINIV1.stl) | Suporte padrão ou árvore | Se necessário imprimir com saias (brim)  | ![right 3d](https://github.com/triwaca/openDecabot/blob/main/images/right3D_p.png) |
-| top | 1 | [top_OpenDecabotMINIV1.stl](/3dPrint/top_OpenDecabotMINIV1.stl) | Sem suporte | Imprimir de cabeça para baixo, contém dobradiças | ![top 3d](https://github.com/triwaca/openDecabot/blob/main/images/top3D_p.png) |
-| wheel | 2 | [wheel_OpenDecabotMINIV1.stl](/3dPrint/wheel_OpenDecabotMINIV1.stl) | Suporte árvore | Configurar para que não precise de suporte nas bordas | ![wheel 3d](https://github.com/triwaca/openDecabot/blob/main/images/wheel3D_p.png) |
-| linef | 1 | [lineFollow_OpenDecabotMINIV1.stl](/3dPrint/accessories/lineFollow_OpenDecabotMINIV1.stl) | Sem suporte | Peça opcional. Imprimir inclinado a 45º e com bordas de fixação | ![line follow 3d](https://github.com/triwaca/openDecabot/blob/main/images/linef3D_p.png) |
+| bottom | 1 | [bottom_OpenDecabotMINIV1.stl](https://github.com/triwaca/openDecabot/blob/main/3dPrint/bottom_OpenDecabotMINIV1.stl) | Sem suporte | Contém dobradiças | ![bottom 3d](https://github.com/triwaca/openDecabot/blob/main/images/bottom3D_p.png) |
+| left | 1 | [left_OpenDecabotMINIV1.stl](https://github.com/triwaca/openDecabot/blob/main/3dPrint/left_OpenDecabotMINIV1.stl) | Suporte padrão ou árvore | Se necessário imprimir com saias (brim) | ![left 3d](https://github.com/triwaca/openDecabot/blob/main/images/left3D_p.png) |
+| right | 1 | [right_OpenDecabotMINIV1.stl](https://github.com/triwaca/openDecabot/blob/main/3dPrint/right_OpenDecabotMINIV1.stl) | Suporte padrão ou árvore | Se necessário imprimir com saias (brim)  | ![right 3d](https://github.com/triwaca/openDecabot/blob/main/images/right3D_p.png) |
+| top | 1 | [top_OpenDecabotMINIV1.stl](https://github.com/triwaca/openDecabot/blob/main/3dPrint/top_OpenDecabotMINIV1.stl) | Sem suporte | Imprimir de cabeça para baixo, contém dobradiças | ![top 3d](https://github.com/triwaca/openDecabot/blob/main/images/top3D_p.png) |
+| wheel | 2 | [wheel_OpenDecabotMINIV1.stl](https://github.com/triwaca/openDecabot/blob/main/3dPrint/wheel_OpenDecabotMINIV1.stl) ou [wheelWithSupport_OpenDecabotMINIV1.stl](https://github.com/triwaca/openDecabot/blob/main/3dPrint/wheelWithSupport_OpenDecabotMINIV1.stl)| Sem suporte | O modelo opcional _WithSupport_ faz o encaixe com o eixo do motor através do suporte que vem junto com o servo | ![wheel 3d](https://github.com/triwaca/openDecabot/blob/main/images/wheel3D_p.png) |
+| linef | 1 | [lineFollow_OpenDecabotMINIV1.stl](https://github.com/triwaca/openDecabot/blob/main/3dPrint/accessories/lineFollow_OpenDecabotMINIV1.stl) | Sem suporte | Peça opcional. Imprimir inclinado a 45º e com bordas de fixação | ![line follow 3d](https://github.com/triwaca/openDecabot/blob/main/images/linef3D_p.png) |
 
 ![Peças 3D todas juntas](https://github.com/triwaca/openDecabot/blob/main/images/3dprinted_openDecabotMini.jpg)
 
-# Ferramentas
+# Ferramentas ![Fácil](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot4.png)
 
 As ferramentas necessárias para a montagem e programação são as seguintes:
 | ferramenta | observação |
@@ -41,7 +41,8 @@ As ferramentas necessárias para a montagem e programação são as seguintes:
 
 # Montagem dos circuitos
 
-## Microcontroladora Wemos D1 Mini
+## Microcontroladora Wemos D1 Mini ![Mediano](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot3.png)
+[![Médiano](url)](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot3.png)
 
 ![Wemos D1 Mini](https://github.com/triwaca/openDecabot/blob/main/images/componentsWemos_wemosD1Mini.JPG)
 
@@ -53,8 +54,7 @@ Para auxiliar na solda, encaixe seu Wemos D1 Mini em uma protoboard ou outra shi
 
 ![Wemos D1 Mini sendo soldado](https://github.com/triwaca/openDecabot/blob/main/images/componentsWemos_wemosD1MiniSoldering.jpeg)
 
-## Servo Motores 360
-
+## Servo Motores 360 ![Super fácil](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot5.png)
 O robô open Decabot usa dois servos do tipo 360º, ou giro livre. Este servo se caracteriza por não ter o potenciômetro dentro dele, o que permite que ele gire livremente. Os servos comuns só movem-se entre 0º e 180º.
 
 ![Diferença entre um servo motor normal e um 360](https://github.com/triwaca/openDecabot/blob/main/images/componentsWemos_servoDiferences.JPG)
@@ -67,7 +67,8 @@ O mais importante para a montagem são os pequenos parafusos que prendem a roda 
 
 ![Servo Motor 5v](https://github.com/triwaca/openDecabot/blob/main/images/componentsWemos_servo.JPG)
 
-## Display Matriz de LED
+## Display Matriz de LED ![Mediano](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot3.png)
+[![Médiano](url)](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot3.png)
 
 ![Wemos LED matrix](https://github.com/triwaca/openDecabot/blob/main/images/componentsWemos_ledMatrix.JPG)
 
@@ -79,13 +80,13 @@ O display encaixa-se no Wemos D1 Mini como mostrado na figura abaixo:
 
 ![Wemos LED matrix montado](https://github.com/triwaca/openDecabot/blob/main/images/componentsWemos_ledMatrixConnected.JPG)
 
-## Decabot Mini Shield Lite
+## Decabot Mini Shield Lite ![Mediano](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot3.png)
 
 ![Wemos Decabot Mini Shield Lite](https://github.com/triwaca/openDecabot/blob/main/decabotMiniShield/openDecabot_miniShieldOnHand.png)
 
 A conexão entre as pilhas, os servo motores e a controladora é feita por uma shield específica, chamada de Decabot Mini Shield Lite. Ela pode ser adquirida com parceiros comerciais, ou pode ser montada uma versão simplificada dela usando uma placa de circuitos PCB pré-perfurada. A versão comprada tem, além das conexões dos servos nas portas D0 e D6, um Buzzer na porta D8, conexão para giroscópio, acelerômetro e magnetômetro I2C, conexão para tela OLED I2C, e conexão para sensores diversos (como seguidores de linha).
 
-### Montando uma Mini Shield
+### Montando uma Mini Shield ![Expert](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot1.png)
 
 Para montar uma mini shield recomendamos usar como base uma placa de circuitos virgem pré-perfurada. A placa que for usada precisa ter pelo menos 10 furos de lado a lado e o ideal de 9 ou 10 furos de cima a abaixo. A placa, após cortada, não pode ter mais de 30mm de largura nem de altura. Recomendamos a compra do modelo pré-perfurado de 30mm por 70mm, para ser cortado. 
 
@@ -128,7 +129,7 @@ Aqui uma imagem de outra shield caseira feita com um par de conectores KK macho 
 
 ![Cut perfboard](https://github.com/triwaca/openDecabot/blob/main/images/miniShield_7.JPG)
 
-# Montagem Geral
+# Montagem Geral ![Super fácil](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot5.png)
 
 Tenha à mão todos os componentes e ferramentas para a montagem antes de iniciar. 
 
