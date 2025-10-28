@@ -38,3 +38,9 @@ O seu robô será reconhecido pelo seu computador Windows como uma porta `COM`. 
 2. Conecte seu robô openDecabot em uma porta USB no seu computador, usando um cabo microUSB. Tenha certeza que o cabo é do tipo de dados (alguns cabos que vêm em powerbanks são somente para carregar bateria). 
 3. Abra novamente o menu `Ferramentas` e depois `Porta`. Agora seu computador deve ter mostrado alguma porta COM a mais. Esta é a porta COM do seu robô. 
 4. Se necessário repita o processo: Desligue o cabo USB, veja quais portas aparecem, e depois ligue novamente. 
+
+# Controlando seu robô com controle remoto
+![Médio](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot3.png)
+
+Para fazer um teste de movimento do robô openDecabot você pode usar o código [decabot_webControler.ino](https://github.com/triwaca/openDecabot/blob/main/ArduinoSketch/webEyes_openDecabot/webEyes_openDecabot/decabot_webControler.ino). Neste código seu robô irá funcionar como um roteador de wi-fi, mostrando um controle remoto simplificado de movimentos básicos. Para usar, faça a gravação do código no seu Wemos D1 Mini (controladora do openDecabot). Depois, com seu celular, procure a rede Wi-Fi `MeuDecabot` e conecte. O seu celular irá dizer que é necessário fazer login, e irá mostrar uma página de internet com os botões de controle do robô. 
+![celular com interface web de controle remoto de robô](https://github.com/triwaca/openDecabot/blob/main/images/webReomte.jpg)
