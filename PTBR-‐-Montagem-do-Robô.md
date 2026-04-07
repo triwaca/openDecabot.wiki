@@ -86,50 +86,7 @@ A conexão entre as pilhas, os servo motores e a controladora é feita por uma s
 
 ![Wemos Decabot Mini Shield Lite](https://github.com/triwaca/openDecabot/blob/main/decabotMiniShield/openDecabot_miniShieldOnHand.png)
 
-Você pode comprar uma Decabot Mini Shield montada, ou mesmo um conjunto com todas as peças necessárias para programar seu openDecabot com nossos parceiros comerciais, através do link [parceiros comerciais Decabot](https://github.com/triwaca/openDecabot/wiki/Parceiros-Comerciais-Decabot).
-
-### Montando uma Mini Shield ![Expert](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot1.png)
-
-Para montar uma mini shield recomendamos usar como base uma placa de circuitos virgem pré-perfurada. A placa que for usada precisa ter pelo menos 10 furos de lado a lado e o ideal de 9 ou 10 furos de cima a abaixo. A placa, após cortada, não pode ter mais de 30mm de largura nem de altura. Recomendamos a compra do modelo pré-perfurado de 30mm por 70mm, para ser cortado. 
-
-![New perfboard](https://github.com/triwaca/openDecabot/blob/main/images/componentsWemos_perfBoardNew.JPG)
-
-O circuito básico da placa está exibido a seguir. Trata-se apenas de uma ponte de conexão entre os servo motores aos pinos D0 e D6, além da alimentação com 5 volts. Também temos a conexão das pilhas até o pino 5 volts, antes passando por uma chave liga-desliga. 
-
-![Homemade Mini Shield Lite](https://github.com/triwaca/openDecabot/blob/main/decabotMiniShield/openDecabot_basicCircuit.png)
-
-A sugestão de solda das trilhas e conectores está diagramada a seguir. São necessários os seguintes componentes:
-* 2 x barra de pinos fêmea 8x1
-* 1 x chave liga-desliga pequena
-* 2 x barra de pinos macho 3x1
-* 1 x conector para o fio de baterias (opções KK, JST, Dupont, ou Borne KRE)
-
-![Homemade Mini Shield Lite](https://github.com/triwaca/openDecabot/blob/main/decabotMiniShield/openDecabot_homemadePcb.png)
-
-1. Corte a placa pré-perfurada de forma que você tenha uma matriz de furos de 10 de largura por 11 de altura. 
-
-![Cut perfboard](https://github.com/triwaca/openDecabot/blob/main/images/miniShield_1.JPG)
-
-2. Solde dois conectores de barras de pino 8x1 fêmea, deixando uma linha livre no topo. 
-
-![perfboard with pin headers 8x1](https://github.com/triwaca/openDecabot/blob/main/images/miniShield_2.JPG)
-![perfboard back with pin headers 8x1](https://github.com/triwaca/openDecabot/blob/main/images/miniShield_3.JPG)
-
-3. Solde na parte de trás a chave liga-desliga e o conector de bateria (aqui no caso um Borne KRE para aparafusar os fios). Use as posições indicadas no diagrama apresentado anteriormente. 
-
-![perfboard with basic components](https://github.com/triwaca/openDecabot/blob/main/images/miniShield_4.JPG)
-
-4. Desenhe as trilhas do circuito indicado com solda. Esse processo exige uma boa técnica de solda. Revise as conexões com um multímetro. 
-
-![perfboard with circuit trails](https://github.com/triwaca/openDecabot/blob/main/images/miniShield_5.JPG)
-
-5. A montagem da placa com o restante das placas de LED e controladora deve ficar assim, com os conectores e chave liga-desliga para trás:
-
-![Cut perfboard](https://github.com/triwaca/openDecabot/blob/main/images/miniShield_6.JPG)
-
-Aqui uma imagem de outra shield caseira feita com um par de conectores KK macho fêmea para a bateria:
-
-![Cut perfboard](https://github.com/triwaca/openDecabot/blob/main/images/miniShield_7.JPG)
+Você pode comprar uma Decabot Mini Shield montada, ou mesmo um conjunto com todas as peças necessárias para programar seu openDecabot com nossos parceiros comerciais, através do link [parceiros comerciais Decabot](https://github.com/triwaca/openDecabot/wiki/Parceiros-Comerciais-Decabot). Ou caso queira montar sua própria placa acesse o link [montando mini shield Decabot](https://github.com/triwaca/openDecabot/wiki/Montando-uma-Mini-Shield-Decabot)
 
 # Montagem Geral ![Super fácil](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot5.png)
 
@@ -139,42 +96,46 @@ Tenha à mão todos os componentes e ferramentas para a montagem antes de inicia
 
 ![Montando decabot passo 1](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_0.png)
 
-2. Encaixe um servo motor 360 no chassi principal, prendendo-o com a peça lateral, direita ou esquerda. Para prender, use dois parafusos 3mm (comprimento pelo menos 12mm), e chave phillips/fenda pequena. 
+2. Encaixe um servo motor 360 no chassi principal, prendendo-o com pequenos parafusos que vem junto do seu servo, na direita ou esquerda. Para prender, use dois parafusos 2mm, e chave philips pequena.
 
 ![Montando decabot passo 1](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_1.png)
 
-3. Ao encaixar os servo motores, use o gancho e passador de fio para posicionar e prender os fios dos motores. 
+3. Encaixe a lateral correspondente e aparafuse com 2 parafusos de 3mm e chave philips. 
 
 ![Montando decabot passo 2](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_2.PNG)
 
-4. Encaixe o suporte de 4 pilhas AA na parte de baixo do chassi. Passe os fios pelas canaletas para que fiquem visíveis por cima do chassi. 
+4. Encaixe o suporte de 4 pilhas AA na parte de baixo do chassi. Passe os fios pelas canaletas para que fiquem visíveis por cima do chassi. Tenha atenção para que nenhum fio fique preso entre as peças. 
 
 ![Montando decabot passo 3](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_3.PNG)
 
-5. Coloque o segundo motor e prenda-o com a outra peça lateral e mais dois parafusos 3mm. 
+5. Coloque o segundo motor e prenda-o com a outros parafusos de 2mm. 
 
 ![Montando decabot passo 4](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_4.PNG)
 
-6. Parafuse as rodas nos servo motores usando os parafusos pequenos presentes nos acessórios do seu servomotor. Use uma chave pequena phillips ou uma chave de relojoeiro. Os parafusos devem estar bem presos, ao ponto que ao forçar o giro das rodas, que os servo motores também girem. 
+6. Aparafuse a segunda lateral do robô com outros dois parafusos 3mm e chave philips. 
 
-![Montando decabot passo 5](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_5.PNG)
+![Montando decabot passo 6](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_5.PNG)
 
-7. Se não tiver colocado ainda os pneus, coloque-os nas rodas com cuidado, se necessário rodando as rodas para encaixar. 
-
-![Montando decabot passo 6](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_6.PNG)
-
-8. (Opcional) Encaixe a plaqueta de acrílico na frente do chassi usando dois parafusos de 3mm. 
+7. (Opcional) Encaixe a plaqueta de acrílico na frente do chassi usando dois parafusos de 3mm. 
 
 ![Montando decabot passo 7](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_7.PNG)
 
-9. Monte as placas de circuito entre si, e as encaixe no chassi por dentro, primeiro encaixando a parte da frente (matriz de LED) e depois posicionando a traseira. Nesse momento faça as devidas conexões dos motores servo e dos fios do suporte de bateria. Lembre-se que a **porta USB** do Wemos D1 mini deve apontar **para cima**!
+8. Monte as placas de circuito entre si, e as encaixe no chassi por dentro, primeiro encaixando a parte da frente (matriz de LED) e depois posicionando a traseira. Nesse momento faça as devidas conexões dos motores servo e dos fios do suporte de bateria. Lembre-se que a **porta USB** do Wemos D1 mini deve apontar **para cima**!
 
 ![Montando decabot passo 8](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_8.PNG)
+
+9. Para prender bem as placas de circuito pegue a pequena peça de fixação e aparafuse no chassi, abraçando as placas.
+
+![Montando decabot passo 8.1](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_81.png)
 
 10. Encaixe a peça guia das placas, posicionando-a de forma que as placas fiquem presas. Fixe tudo com um parafuso de 3mm.
 
 ![Montando decabot passo 9](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_9.PNG)
 
-11. Parafuse a capota usando dois parafusos de 3mm e chave correspondente. As portas devem fechar e abrir com facilidade. 
+11. Parafuse a capota usando dois parafusos de 3mm e chave correspondente. A escotilha deve fechar e abrir com facilidade. 
 
-![Montando decabot passo final](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_A.PNG)
+![Montando decabot passo final](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_10.png)
+
+12. Parafuse as rodas nos servo motores usando os parafusos pequenos presentes nos acessórios do seu servomotor. Use uma chave pequena philips ou uma chave de relojoeiro. Os parafusos devem estar bem presos, ao ponto que ao forçar o giro das rodas, que os servo motores também girem. 
+
+![Montando decabot passo final](https://github.com/triwaca/openDecabot/blob/main/images/montagemOpenDecabot_11.png)
