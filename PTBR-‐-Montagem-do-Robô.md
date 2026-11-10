@@ -15,7 +15,7 @@ Aqui você encontrará a lista de componentes necessários para montar um Decabo
 
 # Impressão 3D ![Mediano](https://github.com/triwaca/openDecabot/blob/main/images/lickertDecabot3.png)
 
-Aqui temos a listagem das peças 3D necessárias para a impressão do chassi inteiro,e as recomendações que damos para a melhor qualidade em cada impressão. As peças podem ser impressas tanto em PLA quando ABS, e foram testadas em altura de camada 0,20mm. As peças que contém dobradiças não devem ser impressas com suportes, pois estes podem entupir as dobradiças, fazendo com que o mecanismo não funcione.
+Aqui temos a listagem das peças 3D necessárias para a impressão do chassi inteiro,e as recomendações que damos para a melhor qualidade em cada impressão. As peças podem ser impressas tanto em PLA quando ABS, e foram testadas em altura de camada 0,20mm e em 0,24mm. As peças que contém dobradiças não devem ser impressas com suportes, pois estes podem entupir as dobradiças, fazendo com que o mecanismo não funcione.
 
 | peça | quant | arquivo | suporte | observação | imagem |
 |------|------|------|------|------|------|
